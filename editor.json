@@ -13,5 +13,12 @@
     "fontFamily": "Sarasa Mono SC Nerd Font",
     "ligatures": true,
     "showWhitespace": false
+  },
+  "inspections": {
+    "default": {
+      "builtin:spelling": {
+        "enabled": false
+      }
+    }
   }
 }
