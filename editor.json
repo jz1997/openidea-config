@@ -12,6 +12,7 @@
     "fallbackFont": "Sarasa Mono SC Nerd Font",
     "fontFamily": "Sarasa Mono SC Nerd Font",
     "ligatures": true,
+    "lineHeight": 26,
     "showWhitespace": false
   },
   "inspections": {
