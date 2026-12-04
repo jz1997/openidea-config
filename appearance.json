@@ -1,0 +1,26 @@
+{
+  "appearance": {
+    "accent": "#3871e1",
+    "compactMode": true,
+    "differentToolWindowBackground": false,
+    "editorAntialiasing": "greyscale",
+    "ideAntialiasing": "greyscale",
+    "locale": "zh",
+    "mainMenuStyle": "hamburger",
+    "navigationBar": "statusBar",
+    "projectColorStrength": 22,
+    "projectColorsInToolbar": true,
+    "reduceMotion": false,
+    "rememberToolWindowSizes": false,
+    "showMainToolbar": true,
+    "showToolWindowBadges": true,
+    "showToolWindowBars": true,
+    "smallTreeIndents": true,
+    "syncWithOs": true,
+    "theme": "light",
+    "uiFontFamily": "Sarasa Mono SC Nerd Font",
+    "uiFontSize": 13,
+    "useCustomFont": true,
+    "widescreenToolWindows": false
+  }
+}

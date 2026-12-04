@@ -1,0 +1,24 @@
+{
+  "notifications": {
+    "groups": {
+      "run": {
+        "display": "none",
+        "log": true
+      },
+      "system": {
+        "display": "none",
+        "log": true
+      }
+    }
+  },
+  "vcs": {
+    "commit": {
+      "agent": "codex",
+      "agentEffort": "low",
+      "agentModel": "shuai-codex-fast/gpt-6.1-terra",
+      "analyzeCode": false,
+      "checkTodo": false,
+      "postponeSlowChecks": false
+    }
+  }
+}

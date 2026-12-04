@@ -1,0 +1,12 @@
+{
+  "keymapOverrides": {
+    "editor.decreaseFontSizeAll": [
+      "Alt+Shift+,",
+      "Ctrl+WheelDown"
+    ],
+    "editor.increaseFontSizeAll": [
+      "Alt+Shift+.",
+      "Ctrl+WheelUp"
+    ]
+  }
+}
