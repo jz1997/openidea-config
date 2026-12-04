@@ -1,7 +1,17 @@
 {
   "editor": {
+    "appearance": {
+      "blockCaret": false,
+      "caretBlinkPeriod": 500,
+      "caretMovementStyle": "gliding",
+      "methodSeparators": false,
+      "rainbowIndentGuides": true,
+      "smoothCaretBlinking": true,
+      "smoothCaretMovement": true
+    },
     "fallbackFont": "Sarasa Mono SC Nerd Font",
     "fontFamily": "Sarasa Mono SC Nerd Font",
-    "ligatures": true
+    "ligatures": true,
+    "showWhitespace": false
   }
 }
