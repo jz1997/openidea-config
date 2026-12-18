@@ -17,7 +17,7 @@
     "showToolWindowBars": true,
     "smallTreeIndents": true,
     "syncWithOs": false,
-    "theme": "plugin:huanglininn.nebula-aura/nebula-aura-dark",
+    "theme": "dark",
     "uiFontFamily": "Sarasa Mono SC Nerd Font",
     "uiFontSize": 13,
     "useCustomFont": true,
