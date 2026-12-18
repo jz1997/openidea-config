@@ -13,7 +13,8 @@
     "fontFamily": "Sarasa Mono SC Nerd Font",
     "ligatures": true,
     "lineHeight": 26,
-    "showWhitespace": false
+    "showWhitespace": false,
+    "stickyScroll": false
   },
   "inspections": {
     "default": {
