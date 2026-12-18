@@ -7,6 +7,10 @@
     "editor.increaseFontSizeAll": [
       "Alt+Shift+.",
       "Ctrl+WheelUp"
-    ]
+    ],
+    "endpoints.show": [
+      "Alt+Shift+E"
+    ],
+    "python.console.executeSelection": []
   }
 }
